@@ -29,7 +29,7 @@ const navigation = [
 const pageDetails = {
   dashboard: { title: "Dashboard", subtitle: "Welcome back, Admin. Here’s your task overview.", heading: "Your workspace", description: "A clear view of what needs your attention today." },
   tasks: { title: "My Tasks", subtitle: "Your active work, all in one place.", heading: "Tasks to do", description: "Keep moving through your current tasks." },
-  completed: { title: "Completed Tasks", subtitle: "A record of the work you’ve finished.", heading: "Completed tasks", description: "Everything you’ve marked as complete." },
+  completed: { title: "Completed Tasks", subtitle: "", heading: "Completed tasks", description: "" },
   settings: { title: "Settings", subtitle: "Manage your profile and task preferences.", heading: "Your preferences", description: "Settings for your Management solution workspace." },
 };
 
